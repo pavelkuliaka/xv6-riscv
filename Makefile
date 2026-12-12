@@ -153,6 +153,7 @@ UPROGS=\
 	$U/_sync\
 	$U/_task\
 	$U/_addtest\
+	$U/_bigtest\
 
 fs.img: mkfs/mkfs README $(UPROGS)
 	mkfs/mkfs fs.img README $(UPROGS)
